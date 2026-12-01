@@ -77,6 +77,7 @@
       rar
       unrar
       sqlite
+      sqlitebrowser
       csvlens
       visidata
       tabularis
@@ -322,6 +323,7 @@
   };
   virtualisation = {
     docker.enable = false;
+    spiceUSBRedirection.enable = true;
     podman = {
       enable = true;
       dockerSocket.enable = true;

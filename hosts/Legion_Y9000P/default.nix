@@ -52,5 +52,10 @@
       xdg-desktop-portal-gtk
     ];
   };
+  services.ipp-usb.enable = true;
+  # HP LaserJet Professional M1136 MFP 使用插件型 hpcups 驱动，
+  # 必须用 hplipWithPlugin（含 HP 专有插件），否则作业会因
+  # hplip.plugin-error / "Plugin version is not matching" 失败。
+  services.printing.drivers = [ pkgs.hplipWithPlugin ];
 
 }
