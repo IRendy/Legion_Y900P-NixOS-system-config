@@ -44,7 +44,8 @@
       ranger
       bc
       qbittorrent
-      emacs-git
+      # emacs-git
+      emacs
       librewolf
       chromium
       jellyfin
@@ -54,7 +55,7 @@
       arion
       docker-client
       docker-compose
-      ollama-cuda
+      # ollama-cuda
       # dsh
       fish # shell
       elvish
@@ -155,7 +156,7 @@
           matplotlib
           tkinter
           numba
-          modelscope
+          # modelscope
           rich
           click
           tqdm
@@ -207,7 +208,7 @@
     enable = true;
     openFirewall = true;
   };
-  services.ollama.package = pkgs.ollma-cuda;
+  # services.ollama.package = pkgs.ollma-cuda;
   programs.firefox.enable = true;
   programs.steam.enable = true;
   programs.gamemode.enable = true;

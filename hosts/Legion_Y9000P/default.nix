@@ -35,6 +35,7 @@
       thunderbird
       mpv
       kdePackages.elisa
+      kdePackages.kdenlive
       termusic
       deadbeef
       strawberry

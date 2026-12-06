@@ -13,9 +13,9 @@ stdenv.mkDerivation (finalAttrs: {
 
   src = fetchurl {
     url = "https://github.com/taurusxin/ncmdump/releases/download/${finalAttrs.version}/ncmdump-${finalAttrs.version}-${
-      if stdenv.isLinux then
+      if stdenv.hostPlatform.isLinux then
         "linux-amd64"
-      else if stdenv.isDarwin then
+      else if stdenv.hostPlatform.isDarwin then
         "macos-arm64"
       else
         throw "Unsupported platform: ${stdenv.hostPlatform.system}"

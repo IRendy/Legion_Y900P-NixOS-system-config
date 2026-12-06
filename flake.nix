@@ -19,7 +19,7 @@
   };
   inputs = {
     # nixpkgs.url = "git+https://mirrors.nju.edu.cn/git/nixpkgs.git?ref=nixos-26.05&shallow=1";
-    nixpkgs.url = "git+https://mirrors.tuna.tsinghua.edu.cn/git/nixpkgs.git?ref=nixos-26.05&shallow=1";
+    nixpkgs.url = "git+https://mirrors.tuna.tsinghua.edu.cn/git/nixpkgs.git?ref=nixos-26.11&shallow=1";
     # deepseek-harness.url = "github:Moraxyc/deepseek-harness.nix";
     # home-manager = {
     #   url = "github:nix-community/home-manager/release-26.05";
