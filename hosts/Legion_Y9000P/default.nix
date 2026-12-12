@@ -46,6 +46,8 @@
       obs-studio
       blender
       godot
+      hardinfo2
+      tio # serial
       libreoffice
       onlyoffice-desktopeditors
       gsettings-desktop-schemas

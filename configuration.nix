@@ -39,5 +39,5 @@
     SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", GROUP="dialout", MODE="0660", ENV{ID_MM_DEVICE_IGNORE}="1"
   '';
   nixpkgs.config.permittedInsecurePackages = [ "pnpm-10.34.0" ];
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }

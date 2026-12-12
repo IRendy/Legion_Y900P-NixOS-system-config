@@ -247,6 +247,7 @@
     };
     shellAliases = {
       cls = "clear";
+      ls = "eza";
       lgens = "sudo nix-env --list-generations --profile /nix/var/nix/profiles/system";
       delgens = "sudo nix-env --delete-generations --profile /nix/var/nix/profiles/system";
     };
