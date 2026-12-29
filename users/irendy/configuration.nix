@@ -127,6 +127,15 @@
       uv
       ruff
       ruby
+      uiua
+      (octaveFull.withPackages (
+        ps: with ps; [
+          symbolic
+          signal
+          control
+          image
+        ]
+      ))
       (cutter.withPlugins (
         ps: with ps; [
           jsdec
@@ -153,6 +162,8 @@
           django
           flask
           numpy
+          sympy
+          scipy
           matplotlib
           tkinter
           numba
@@ -178,6 +189,7 @@
           ps.pyproj
           ps.timezonefinder
           ps.skyfield
+          ps.defusedxml
         ];
       })
       stellarium
@@ -201,13 +213,46 @@
   };
 
   networking.hosts = {
-    "101.42.138.7" = [ "server1" ];
+    "192.168.0.104" = [
+      "centerm"
+      "centerm1"
+    ];
+    "192.168.0.184" = [
+      "legion_irx8"
+      "legion_y9000p_irx8"
+      "legion_y9000p"
+      "legion"
+    ];
+    "192.168.0.196" = [
+      "thinkpad_x230"
+      "tpx230"
+      "thinkpad"
+    ];
+    "100.105.19.33" = [
+      "legion_tailscale"
+    ];
+    "100.70.63.92" = [
+      "centerm_tailscale"
+    ];
+    "100.103.22.118" = [
+      "thinkpad_x230_tailscale"
+    ];
   };
   services.flatpak.enable = true;
   services.jellyfin = {
     enable = true;
     openFirewall = true;
   };
+
+  services.tailscale = {
+    enable = true;
+    openFirewall = true;
+  };
+  networking.nftables.enable = true;
+  systemd.services.tailscaled.serviceConfig.Environment = [
+    "TS_DEBUG_FIREWALL_MODE=nftables"
+  ];
+
   # services.ollama.package = pkgs.ollma-cuda;
   programs.firefox.enable = true;
   programs.steam.enable = true;
@@ -243,7 +288,7 @@
         "eza"
         "extract"
       ];
-      theme = "michelebologna";
+      theme = "fishy";
     };
     shellAliases = {
       cls = "clear";
